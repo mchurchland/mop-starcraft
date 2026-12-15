@@ -1,0 +1,9 @@
+policy,episodes,shot_down,detonated,still_alive,all_three_alive,shot_down_and_all_three_alive
+stand,432,0,432,0,0,0
+regroup,432,369,63,0,369,369
+kite,432,252,180,0,252,252
+0,1296,2,1294,0,2,2
+25,1296,2,1294,0,2,2
+50,1296,0,1296,0,0,0
+75,1296,0,1296,0,0,0
+100,1296,0,1296,0,0,0

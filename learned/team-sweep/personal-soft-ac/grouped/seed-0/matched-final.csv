@@ -1,0 +1,16 @@
+layout,seed,cause,end,all_alive,alive,focal
+0,930000,detonated,14,0,2,0
+10,931010,still_alive,,1,3,1
+20,932020,still_alive,,1,3,1
+30,933030,detonated,12,0,2,1
+40,934040,still_alive,,1,3,1
+51,935151,still_alive,,1,3,1
+61,936161,still_alive,,1,3,1
+71,937171,detonated,11,0,2,0
+81,938181,still_alive,,1,3,1
+91,939191,still_alive,,1,3,1
+102,940302,still_alive,,1,3,1
+112,941312,still_alive,,1,3,1
+122,942322,detonated,10,0,2,0
+132,943332,still_alive,,1,3,1
+143,944443,still_alive,,1,3,1

@@ -1,0 +1,11 @@
+horizon=120
+gamma=0.995
+weights=[0]
+updates=200
+batch_size=8
+seeds=3
+heldout_per_weight=15
+enemy_hp=None
+curriculum_hp_start=None
+relative_state=True
+actor_observation=team-positions

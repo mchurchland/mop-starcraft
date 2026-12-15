@@ -1,0 +1,9 @@
+horizon=40
+gamma=0.98
+weights=[0, 50, 100]
+updates=240
+batch_size=12
+seeds=3
+heldout_per_weight=3
+enemy_hp=None
+curriculum_hp_start=10.0

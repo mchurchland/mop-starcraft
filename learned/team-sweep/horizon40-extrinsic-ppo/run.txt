@@ -1,0 +1,6 @@
+batch=32
+max_updates=100
+seeds=6
+selected_seed=4
+selected_validation_reward=4.5465607638888885
+selected_seed_training_episodes=3200

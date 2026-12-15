@@ -1,0 +1,16 @@
+split,layout,seed,end_step,cause,marines_alive
+train,37,20813025,7,detonated,2
+train,138,1141050035,5,detonated,2
+train,184,903294410,4,detonated,2
+train,63,1419367531,9,detonated,1
+train,132,155639011,7,detonated,1
+train,167,2110313433,6,detonated,0
+train,108,26941853,6,detonated,2
+train,25,1661845251,4,detonated,2
+train,33,1153570135,3,detonated,2
+train,185,1718009002,5,detonated,2
+test,0,81000,5,detonated,2
+test,29,83900,5,detonated,1
+test,58,86800,4,detonated,2
+test,87,89700,5,detonated,2
+test,116,92600,6,detonated,2

@@ -1,0 +1,8 @@
+horizon=40
+gamma=0.95
+weights=[100]
+updates=80
+batch_size=12
+seeds=3
+test_draws=3
+enemy_hp=None

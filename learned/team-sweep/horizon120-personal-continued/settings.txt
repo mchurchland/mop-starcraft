@@ -1,0 +1,10 @@
+horizon=120
+gamma=0.995
+weights=[0]
+updates=200
+batch_size=8
+seeds=3
+heldout_per_weight=15
+enemy_hp=None
+curriculum_hp_start=None
+resumed_from=/home/saki/Desktop/rez/multi-agent-mop-starcraft/experiments/learned/team-sweep/horizon120-personal-intrinsic

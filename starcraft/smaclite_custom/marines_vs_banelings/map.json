@@ -1,0 +1,18 @@
+{
+  "name": "marine_intercept_banelings",
+  "width": 24,
+  "height": 24,
+  "num_allied_units": 3,
+  "num_enemy_units": 1,
+  "groups": [
+    {"x": 13, "y": 16, "faction": "ALLY", "units": {"MARINE": 1}},
+    {"x": 9, "y": 16, "faction": "ALLY", "units": {"MARINE": 2}},
+    {"x": 19, "y": 16, "faction": "ENEMY", "units": {"BANELING": 1}}
+  ],
+  "attack_point": [9, 16],
+  "terrain_preset": "SIMPLE",
+  "ally_has_shields": false,
+  "enemy_has_shields": false,
+  "num_unit_types": 2,
+  "unit_type_ids": {"MARINE": 0, "BANELING": 1}
+}

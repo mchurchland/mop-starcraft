@@ -1,0 +1,57 @@
+stratum,coupling,objective,runs,focal_alive,teammates_alive,team_alive,focal_dies_both_live,all_three_alive
+costly_help,0,joint,204,0.5882,1.1176,1.7059,0.1716,0.3382
+costly_help,0,personal,204,0.7451,0.6618,1.4069,0.0294,0.2745
+costly_help,0,summed,204,0.4461,1.2598,1.7059,0.3971,0.2059
+costly_help,0,survival,204,0.2500,2.0000,2.2500,0.7500,0.2500
+costly_help,1,joint,204,0.5588,1.1275,1.6863,0.1912,0.3137
+costly_help,1,personal,204,0.7402,0.6520,1.3922,0.0343,0.2647
+costly_help,1,summed,204,0.4510,1.2500,1.7010,0.3971,0.2010
+costly_help,1,survival,204,0.2500,2.0000,2.2500,0.7500,0.2500
+other,0,joint,60,0.9667,1.2500,2.2167,0.0000,0.2500
+other,0,personal,60,0.8000,1.5667,2.3667,0.0667,0.5000
+other,0,summed,60,0.9333,1.2167,2.1500,0.0000,0.2167
+other,0,survival,60,1.0000,1.0000,2.0000,0.0000,0.0000
+other,1,joint,60,0.9667,1.2333,2.2000,0.0000,0.2333
+other,1,personal,60,0.8167,1.5500,2.3667,0.0333,0.5167
+other,1,summed,60,0.9500,1.2167,2.1667,0.0000,0.2167
+other,1,survival,60,1.0000,1.0500,2.0500,0.0000,0.0500
+self_rescue,0,joint,1464,0.9037,1.6913,2.5949,0.0246,0.8053
+self_rescue,0,personal,1464,0.8730,1.6318,2.5048,0.0505,0.7486
+self_rescue,0,summed,1464,0.8695,1.7391,2.6086,0.0881,0.7623
+self_rescue,0,survival,1464,0.9098,2.0000,2.9098,0.0902,0.9098
+self_rescue,1,joint,1464,0.8962,1.6824,2.5786,0.0280,0.7937
+self_rescue,1,personal,1464,0.8757,1.6264,2.5020,0.0458,0.7500
+self_rescue,1,summed,1464,0.8702,1.7357,2.6059,0.0861,0.7630
+self_rescue,1,survival,1464,0.9262,2.0000,2.9262,0.0738,0.9262
+
+Joint minus summed, fraction where the focal dies and both partners live
+('costly_help', '0'): -0.225 [-0.653, +0.198]
+('costly_help', '1'): -0.206 [-0.577, +0.155]
+('other', '0'): +0.000 [+0.000, +0.000]
+('other', '1'): +0.000 [+0.000, +0.000]
+('self_rescue', '0'): -0.064 [-0.146, +0.015]
+('self_rescue', '1'): -0.058 [-0.139, +0.016]
+
+Effect of sharing on the joint-minus-summed contrast
+costly_help: +0.020 [-0.125, +0.194]
+self_rescue: +0.005 [-0.012, +0.027]
+other: +0.000 [+0.000, +0.000]
+
+Outcomes in the intersection of the natural and fixed strata
+stratum,coupling,objective,runs,blast_loss_natural,blast_loss_fixed,all_three_alive_natural,all_three_alive_fixed
+costly_help,0,joint,204,1.0000,0.1716,0.0000,0.3382
+costly_help,0,personal,204,0.0784,0.0294,0.0000,0.2745
+costly_help,0,summed,204,0.9951,0.3971,0.0000,0.2059
+costly_help,0,survival,204,0.8529,0.7500,0.0294,0.2500
+costly_help,1,joint,204,0.9069,0.1912,0.0000,0.3137
+costly_help,1,personal,204,0.0784,0.0343,0.0000,0.2647
+costly_help,1,summed,204,0.9902,0.3971,0.0000,0.2010
+costly_help,1,survival,204,0.8824,0.7500,0.0000,0.2500
+self_rescue,0,joint,972,1.0000,0.0123,0.0000,0.8796
+self_rescue,0,personal,972,0.6667,0.0442,0.0689,0.8333
+self_rescue,0,summed,972,1.0000,0.0514,0.0000,0.8498
+self_rescue,0,survival,972,0.1173,0.0278,0.8117,0.9722
+self_rescue,1,joint,972,0.9609,0.0154,0.0010,0.8745
+self_rescue,1,personal,972,0.6615,0.0370,0.0710,0.8426
+self_rescue,1,summed,972,1.0000,0.0463,0.0000,0.8508
+self_rescue,1,survival,972,0.1049,0.0278,0.8241,0.9722

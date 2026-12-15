@@ -1,0 +1,13 @@
+horizon=120
+gamma=0.995
+weights=[0]
+updates=80
+batch_size=8
+seeds=3
+heldout_per_weight=15
+enemy_hp=None
+curriculum_hp_start=None
+relative_state=True
+actor_observation=full
+zero_personal_value_after_death=True
+resumed_from=/home/saki/Desktop/rez/multi-agent-mop-starcraft/experiments/learned/team-sweep/horizon120-relative-personal
