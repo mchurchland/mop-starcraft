@@ -6,4 +6,4 @@ batch_size=12
 seeds=3
 heldout_per_weight=3
 enemy_hp=None
-resumed_from=/home/saki/Desktop/rez/multi-agent-mop-starcraft/experiments/learned/team-sweep/horizon40-intrinsic-ppo
+resumed_from=experiments/learned/team-sweep/horizon40-intrinsic-ppo

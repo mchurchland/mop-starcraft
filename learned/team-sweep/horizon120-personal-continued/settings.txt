@@ -7,4 +7,4 @@ seeds=3
 heldout_per_weight=15
 enemy_hp=None
 curriculum_hp_start=None
-resumed_from=/home/saki/Desktop/rez/multi-agent-mop-starcraft/experiments/learned/team-sweep/horizon120-personal-intrinsic
+resumed_from=experiments/learned/team-sweep/horizon120-personal-intrinsic
